@@ -1,0 +1,5 @@
+# IDRiD test photographs
+
+Photographs and grade labels from the Indian Diabetic Retinopathy Image Dataset (IDRiD), Disease Grading test split, by Prasanna Porwal and colleagues. The challenge dataset is licensed under Creative Commons Attribution 4.0 International. [Original dataset](https://ieee-dataport.org/open-access/indian-diabetic-retinopathy-image-dataset-idrid) [Data descriptor](https://doi.org/10.3390/data3030025) [Challenge and licence notice](https://idrid.grand-challenge.org/Data/) [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+These JPEGs are the bytes served by the Hugging Face dataset viewer's IDRiD mirror. This project renamed them using the viewer's zero-based test row index. The datasets-server asset URLs recorded the revision `6dc04fe342e1051f1e289a7d902359b4140d50e8`. `labels.csv` records the mirror's DR grade for each selected image. The selection used the first two rows per grade in the mirror's test split before running inference. [IDRiD mirror](https://huggingface.co/datasets/amin-nejad/idrid-disease-grading/viewer/default/test)
